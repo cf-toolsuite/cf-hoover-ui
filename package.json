@@ -206,7 +206,7 @@
     "@vaadin/form-layout": "25.1.2",
     "@vaadin/grid": "25.1.2",
     "@vaadin/horizontal-layout": "25.1.2",
-    "@vaadin/icon": "25.1.2",
+    "@vaadin/icon": "25.1.15",
     "@vaadin/icons": "25.1.2",
     "@vaadin/input-container": "25.1.2",
     "@vaadin/integer-field": "25.1.2",
