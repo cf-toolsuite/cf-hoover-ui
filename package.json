@@ -192,7 +192,7 @@
     "@vaadin/checkbox": "25.1.2",
     "@vaadin/checkbox-group": "25.1.2",
     "@vaadin/combo-box": "25.1.2",
-    "@vaadin/component-base": "25.1.2",
+    "@vaadin/component-base": "25.1.12",
     "@vaadin/confirm-dialog": "25.1.2",
     "@vaadin/context-menu": "25.1.2",
     "@vaadin/custom-field": "25.1.2",
